@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ブラックホール3D</string>
+
+    <!-- Home Screen -->
+    <string name="home_subtitle">うちゅう かんそく シミュレーター</string>
+
+    <!-- 6 Presets: Hiragana Titles & Scientific Subtitles -->
+    <string name="preset_sgr_a_title">こうちゃくえんばん</string>
+    <string name="preset_sgr_a_subtitle">いて座A*型 · 標準降着円盤</string>
+
+    <string name="preset_m87_title">うちゅうジェット</string>
+    <string name="preset_m87_subtitle">M87*型 · 相対論的ジェット</string>
+
+    <string name="preset_xray_title">ほしを すいこむ</string>
+    <string name="preset_xray_subtitle">X線連星型 · はくちょう座X-1風</string>
+
+    <string name="preset_binary_title">ふたごの がったい</string>
+    <string name="preset_binary_subtitle">連星BH合体 · 重力波</string>
+    <string name="preset_binary_dance_subtitle">NASA風 · 連星BH相互レンズ</string>
+
+    <string name="preset_lens_title">じゅうりょくレンズ</string>
+    <string name="preset_lens_subtitle">静かなBH · アインシュタイン環</string>
+
+    <string name="preset_tde_title">ほしが ひきのばされる</string>
+    <string name="preset_tde_subtitle">潮汐破壊現象 · TDE</string>
+
+    <!-- Simulator Controls -->
+    <string name="action_back">もどる</string>
+    <string name="action_back_hint">ながおし</string>
+    <string name="action_camera_reset">リセット</string>
+
+    <!-- Time Speed -->
+    <string name="speed_slow">スロー</string>
+    <string name="speed_normal">ふつう</string>
+    <string name="speed_fast">はやい</string>
+
+    <!-- Preset-Specific Actions -->
+    <string name="action_throw_star">ほしを なげる</string>
+    <string name="action_jet_active">ジェット つよい</string>
+    <string name="action_jet_quiet">ジェット おだやか</string>
+    <string name="action_star_blue">あおい ほし</string>
+    <string name="action_star_red">あかい ほし</string>
+    <string name="action_binary_merger">がったい</string>
+    <string name="action_binary_dance">ふたごダンス</string>
+    <string name="action_replay">もういちど</string>
+    <string name="action_gw_on">なみ ON</string>
+    <string name="action_gw_off">なみ OFF</string>
+    <string name="action_bg_galaxy">うずまきぎんが</string>
+    <string name="action_bg_milkyway">あまのがわ</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_back_button">長押しまたは2回タップでホーム画面にもどる</string>
+    <string name="cd_camera_reset">カメラを初期位置にリセット</string>
+    <string name="cd_time_speed">時間の速さをスロー・ふつう・はやいで切り替える</string>
+    <string name="cd_audio_on">宇宙の環境音をオンにする</string>
+    <string name="cd_audio_off">宇宙の環境音をミュートにする</string>
+    <string name="cd_throw_star">遠方から星を投げてブラックホールへ吸い込まれる様子を観察する</string>
+    <string name="cd_jet_power_toggle">宇宙ジェットの出力を活動期と静穏期で切り替える</string>
+    <string name="cd_companion_toggle">伴星を青色超巨星と赤色巨星で切り替える</string>
+    <string name="cd_binary_mode_toggle">連星ブラックホール合体とNASA風ふたごダンスを切り替える</string>
+    <string name="cd_replay_sequence">シミュレーションを最初からもう一度再生する</string>
+    <string name="cd_gw_overlay_toggle">重力波の可視化オーバーレイを切り替える</string>
+    <string name="cd_lens_bg_toggle">背景を遠方渦巻銀河と天の川銀河中心で切り替える</string>
+    <string name="cd_toggle_hud_hide">UIを非表示にして鑑賞モードにする</string>
+    <string name="cd_toggle_hud_show">UIを再表示する</string>
+    <string name="cd_close_debug">デバッグパネルを閉じる</string>
+    <string name="cd_blackhole_canvas">ブラックホール3Dシミュレーション画面。1本指で回転、2本指ピンチで拡大縮小できます</string>
+
+    <!-- Hidden Observatory Diagnostics Panel -->
+    <string name="debug_panel_title">OBSERVATORY DIAGNOSTICS</string>
+    <string name="debug_quality_label">QUALITY PRESET</string>
+    <string name="debug_quality_auto">AUTO</string>
+    <string name="debug_quality_high">HIGH</string>
+    <string name="debug_quality_medium">MED</string>
+    <string name="debug_quality_low">LOW</string>
+    <string name="debug_fps_label">FPS</string>
+    <string name="debug_frame_ms_label">FRAME</string>
+    <string name="debug_scale_label">SCALE</string>
+    <string name="debug_steps_label">STEPS</string>
+    <string name="debug_hdr_label">HDR FBO</string>
+    <string name="debug_cam_label">ORBIT</string>
+    <string name="debug_mode_label">TARGET</string>
+    <string name="debug_speed_label">TIME</string>
+
+    <string name="gl_unsupported_title">OpenGL ES 3.0 が必要です</string>
+    <string name="gl_unsupported_message">この端末のGPUはOpenGL ES 3.0のレイマーチング描画に対応していません。</string>
+</resources>
